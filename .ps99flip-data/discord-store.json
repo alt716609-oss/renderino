@@ -1,0 +1,45 @@
+{
+  "profilesByDiscordId": {},
+  "profilesByRobloxId": {},
+  "registeredUsersByUid": {},
+  "tradesById": {},
+  "transactionsByDiscordId": {},
+  "transactionsByRobloxId": {},
+  "transactionsByUid": {},
+  "botSettings": {
+    "ownerOnlyTickets": true
+  },
+  "rooms": [],
+  "coinflips": [],
+  "jackpots": [],
+  "promoCodes": {},
+  "promoRedemptions": {},
+  "siteConfig": {
+    "holderRobloxUsername": "littlechimp_og",
+    "tradeServerUrl": "",
+    "queueOpen": true,
+    "showHolidayLights": false
+  },
+  "taxTreasury": {
+    "gems": 0,
+    "pets": [],
+    "totalTaxGemsCollected": 0,
+    "totalTaxPetsCollected": 0,
+    "giveawaysCount": 0,
+    "eventsCreated": 0,
+    "history": []
+  },
+  "settledMatchIds": {},
+  "forcedDuelWinners": {},
+  "forcedJackpotWinners": {},
+  "chatMessages": [],
+  "rainState": {
+    "active": false,
+    "potGems": 0,
+    "endsAtMs": 0,
+    "startedBy": "",
+    "participants": []
+  },
+  "pendingProofClaims": {},
+  "updatedAtMs": 1797504733006
+}
